@@ -1,0 +1,22 @@
+{
+  "recommendations": [
+    "GitHub.copilot",
+    "GitHub.copilot-chat",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "bradlc.vscode-tailwindcss",
+    "ms-vscode.vscode-typescript-next",
+    "yoavbls.pretty-ts-errors",
+    "wix.vscode-import-cost",
+    "christian-kohler.path-intellisense",
+    "streetsidesoftware.code-spell-checker",
+    "usernamehw.errorlens",
+    "mhutchie.git-graph",
+    "ms-azuretools.vscode-docker",
+    "eamodio.gitlens",
+    "EditorConfig.EditorConfig",
+    "formulahendry.auto-rename-tag",
+    "ritwickdey.LiveServer",
+    "GoogleCloudTools.cloudcode"
+  ]
+}

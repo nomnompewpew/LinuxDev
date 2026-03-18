@@ -1,0 +1,18 @@
+{
+    "editor.fontSize": 14,
+    "editor.tabSize": 2,
+    "editor.formatOnSave": true,
+    "files.autoSave": "onWindowChange",
+    "javascript.validate.enable": false,
+    "typescript.tsdk": "node_modules/typescript/lib",
+    "eslint.alwaysShowRuleFailuresAsWarnings": true,
+    "prettier.requireConfig": true,
+    "git.enableSmartCommit": true,
+    "workbench.colorTheme": "Default Dark+",
+    "workbench.iconTheme": "vscode-icons",
+    "terminal.integrated.shell.linux": "/bin/bash",
+    "editor.codeLens": true,
+    "editor.minimap.enabled": true,
+    "window.zoomLevel": 0,
+    "search.followSymlinks": false
+}

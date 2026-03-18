@@ -1,0 +1,51 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Local env/secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.crt
+*.csr
+*service-account*.json
+*credentials*.json
+*secrets*.json
+firebase-adminsdk*.json
+
+# Local cloud auth/config
+.gcloud/
+.config/gcloud/
+.config/configstore/
+.firebase/
+
+# Node/build artifacts
+node_modules/
+.next/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Logs and temp
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Local override files
+config/mcp/servers.local.json
+config/vscode/settings.local.json
