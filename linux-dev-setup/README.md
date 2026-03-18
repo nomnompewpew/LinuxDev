@@ -9,7 +9,7 @@ Update `REPO_URL` first, then run this in a fresh Debian/Ubuntu terminal.
 ```bash
 set -euo pipefail
 
-REPO_URL="https://github.com/<your-user>/linux-dev-setup.git"
+REPO_URL="https://github.com/nomnompewpew/LinuxDev/linux-dev-setup.git"
 REPO_DIR="$HOME/Projects/linux-dev-setup"
 
 if ! command -v apt >/dev/null 2>&1; then
